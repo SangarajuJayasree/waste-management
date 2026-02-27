@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<style>
+    .main-container {
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-image: url('bi.jpg');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    .content-box {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        z-index: 1;
+    }
+
+    .welcome-heading {
+        font-size: 28px;
+        font-weight: bold;
+        color: green;
+        white-space: nowrap;
+        margin-bottom: 20px;
+    }
+
+    .welcome-img {
+        max-width: 100%;
+        height: 400px;
+        margin-bottom: 20px;
+        border-radius: 20px;
+    }
+
+    .login-btn {
+        padding: 10px 30px;
+        font-size: 18px;
+        font-weight: bold;
+        border-radius: 30px;
+        color: white;
+        background-color: green;
+        border: none;
+        transition: 0.3s;
+        margin-top: 20px;
+    }
+
+    .login-btn:hover {
+        background-color: darkgreen;
+    }
+</style>
+<body>
+    <div class="container-fluid main-container">
+        <div class="content-box">
+            <h1 style="color:green; font-size: 3rem; font-weight: bold; padding: 50px;">HOME PAGE</h1>
+            <img src="your-image.jpg" class="img-fluid welcome-img" alt="Recycling Bin">
+            <br>
+            <a href="index.html" class="btn btn-success login-btn">Login</a>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
